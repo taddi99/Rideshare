@@ -1,0 +1,13 @@
+{
+  "name": "rideshare",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "End-to-end Rideshare platform with email OTP verification, driver onboarding and admin approval, fare bidding, 4-digit boarding PIN verification, and trip ratings.",
+  "scripts": {
+    "dev": "node server.ts",
+    "start": "node server.ts",
+    "build": "node --check server.ts && node --check public/app.js",
+    "lint": "node --check server.ts && node --check public/app.js"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Rideshare",
+  "description": "End-to-end rideshare platform with email OTP verification, driver onboarding and admin approval, fare bidding, 4-digit boarding PIN verification, and trip ratings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
